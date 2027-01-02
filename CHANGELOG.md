@@ -4,6 +4,9 @@ All notable changes to `orion-mcp` are documented here. The format is based on [
 
 ## [Unreleased]
 
+### Added
+- The `agent` example: an agent calling an MCP server's tools, self-contained with an in-process server and a scripted model, so it runs with no server or API key.
+
 ## [0.2.0] - 2026-11-05
 
 ### Changed
