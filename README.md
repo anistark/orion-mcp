@@ -70,6 +70,12 @@ cargo run --example list_tools -- https://mcp.example.com/mcp
 MCP_TOKEN=... cargo run --example list_tools -- https://mcp.example.com/mcp
 ```
 
+`agent` runs an agent whose tools come from an MCP server. It is self-contained — an in-process server and a scripted model — so it needs no server or API key:
+
+```sh
+cargo run --example agent
+```
+
 ## License
 
 MIT © Kumar Anirudha
