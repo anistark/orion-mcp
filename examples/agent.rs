@@ -11,7 +11,8 @@ use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 
 use orion_core::{
-    Agent, AgentConfig, CoreResult, GenerationResult, InferenceParams, LlmBackend, TokenCallback, Tool,
+    Agent, AgentConfig, CoreResult, GenerationResult, InferenceParams, LlmBackend,
+    TokenCallback, Tool,
 };
 use orion_mcp::McpServer;
 use rmcp::model::{
@@ -20,7 +21,9 @@ use rmcp::model::{
 };
 use rmcp::service::RequestContext;
 use rmcp::transport::streamable_http_server::session::local::LocalSessionManager;
-use rmcp::transport::streamable_http_server::{StreamableHttpServerConfig, StreamableHttpService};
+use rmcp::transport::streamable_http_server::{
+    StreamableHttpServerConfig, StreamableHttpService,
+};
 use rmcp::{ErrorData, RoleServer, ServerHandler};
 use serde_json::{Value, json};
 
