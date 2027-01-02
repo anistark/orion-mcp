@@ -16,7 +16,8 @@ Orion MCP is the MCP client for the Orion Agent Harness, published as the `orion
 │   ├── server.rs               # McpServer, McpServerBuilder, the shared connection, timeouts
 │   └── tool.rs                 # McpTool: one server tool as an orion_core::Tool, result rendering
 ├── examples/
-│   └── list_tools.rs           # Connect to a server URL and print its tools
+│   ├── list_tools.rs           # Connect to a server URL and print its tools
+│   └── agent.rs                # An agent calling a server's tools (self-contained)
 ├── tests/mcp_tests.rs          # Integration tests against an in-process rmcp server
 ├── .github/workflows/ci.yml    # fmt + clippy + test on stable & MSRV 1.95
 ├── justfile                    # Task runner commands
